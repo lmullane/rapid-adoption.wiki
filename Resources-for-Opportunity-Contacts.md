@@ -3,6 +3,7 @@ Everything you need to know to collaborate with developers on your government or
 ### Guides
 * Joining the BCDevExchange for government organizations
 * Posting a Pay for Pull
+* Pay for Pull Terms
 * Obtaining approvals for your Pay for Pull
 * Assigning roles for your Pay for Pull
 * Scoping work for Pay for Pull
@@ -10,6 +11,7 @@ Everything you need to know to collaborate with developers on your government or
 * About Pay for Pull Submission Periods
 * Intro to Open Source
 * Open source license considerations for your Pay for Pull
+* Selecting an open source license
 * [GitHub Guide for Public Servants](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Open-Source-Development-Employee-Guide/README.md)
 * [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 * [About Two-Factor Authentication](https://help.github.com/articles/about-two-factor-authentication/)
@@ -17,8 +19,7 @@ Everything you need to know to collaborate with developers on your government or
 * [Create a Repo](https://help.github.com/articles/create-a-repo/)
 * Using the Pay for Pull Repo template
 * [Creating a team](https://help.github.com/articles/creating-a-team/)
-*[Adding organization members to a team](https://help.github.com/articles/adding-organization-members-to-a-team/)
-* Selecting an open source license
+* [Adding organization members to a team](https://help.github.com/articles/adding-organization-members-to-a-team/)
 * An Intro to Agile
 * Writing a User Story
 * Writing Acceptance Criteria
@@ -32,4 +33,3 @@ Everything you need to know to collaborate with developers on your government or
 *[Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
 * [Closing a pull request](https://help.github.com/articles/closing-a-pull-request/)
 * [Deleting branches in a pull request](https://help.github.com/articles/deleting-branches-in-a-pull-request/)
-* Pay for Pull Terms
