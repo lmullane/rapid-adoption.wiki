@@ -4,4 +4,4 @@
 
 Pay for Pull Issuers
 
-Pay for Pull Opportunity Contacts
+[Pay for Pull Opportunity Contacts](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-Opportunity-Contacts)
