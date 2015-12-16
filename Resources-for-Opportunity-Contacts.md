@@ -1,6 +1,15 @@
 Everything you need to know to collaborate with developers on your government organization's Pay for Pull Opportunity.
 
 ### Guides
+* Joining the BCDevExchange for governmemnt organizations
+* Posting a Pay for Pull
+* Obtaining approvals for your Pay for Pull
+* Assigning roles for your Pay for Pull
+* Scoping work for Pay for Pull
+* Communicating technical constraints for your Pay for Pull
+* About Pay for Pull Submission Periods
+* Intro to Open Source
+* Open source license considerations for your Pay for Pull
 * [GitHub Guide for Public Servants](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Open-Source-Development-Employee-Guide/README.md)
 * [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 * [About Two-Factor Authentication](https://help.github.com/articles/about-two-factor-authentication/)
