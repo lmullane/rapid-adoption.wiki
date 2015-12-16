@@ -1,5 +1,8 @@
 ## Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
 
+*  [What is Pay4Pull](###What is Pay4Pull?)
+*  [Get set up with PayPal](###Get set up with PayPal)
+
 ###What is Pay4Pull?
 Essentially it’s cash for code. It’s pretty simple:
 
