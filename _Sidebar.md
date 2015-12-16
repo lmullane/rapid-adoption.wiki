@@ -2,6 +2,6 @@
 
 [Developers](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-developers)
 
-Pay for Pull Issuers
+[Government Program Owners](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-Government-Program-Owners)
 
-[Pay for Pull Opportunity Contacts](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-Opportunity-Contacts)
+[Government Technical Contacts](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-Technical-Contacts)
