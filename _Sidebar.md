@@ -1,6 +1,6 @@
 ## Guides and resources for....
 
-Developers
+[Developers](https://github.com/lmullane/rapid-adoption/wiki/Resources-for-developers)
 
 Government Issuers
 
