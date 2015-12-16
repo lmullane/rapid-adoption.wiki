@@ -1,4 +1,4 @@
-Everything you need to participate in a Pay for Pull Opportunity via the BCDevExchange
+Everything you need to know to collaborate with developers on your government organization's Pay for Pull Opportunity.
 
 ### Guides
 * [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
