@@ -1,4 +1,4 @@
-Everything you need to know to collaborate with developers on your government organization's Pay for Pull Opportunity.
+Everything government program owners need to know to set up a Pay for Pull Opportunity on the BCDevExchange.
 
 ### Guides
 * Joining the BCDevExchange for government organizations
