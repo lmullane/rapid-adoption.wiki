@@ -53,6 +53,6 @@ Some Pay4Pull opportunities will only remain open for a certain period of time, 
 Remember – no matter whether an opportunity has an end date or not, the first pull request (or pull requests, if the opportunity will accept more than one response) that meet the acceptance criteria is the one that will receive payment.
 
 ###Who owns the code?
-All contributors retain the original copyright to their stuff, but by contributing to this project, you grant a world-wide, royalty-free, perpetual, irrevocable, non-exclusive, transferable license to all users under the terms of the licenses under which code, data and content in this project is distributed.
+All contributors retain the original copyright to their stuff, but by contributing to a Pay4Pull project, you grant a world-wide, royalty-free, perpetual, irrevocable, non-exclusive, transferable license to all users under the terms of the licenses under which code, data and content of a project is distributed (you can find license information in each project repo on GitHub).
 
 * Pay for Pull Terms
