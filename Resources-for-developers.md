@@ -1,23 +1,22 @@
 ## Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
 
 ###What is Pay4Pull?
-Essentially it’s cash for code. In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
+Essentially it’s cash for code. It’s pretty simple:
 
-It’s pretty simple:
-
-1. We label a GitHub issue with a “Help Wanted” and a “$ Amount” tag that identify it as an issue we are going to Pay4Pull.
+1. We label a GitHub issue with a “Help Wanted” and a “$ Amount” tag that identify it as an issue for Pay4Pull.
 2. In the issue, we includes a user story and acceptance criteria that describes what we want.
-3. You read issue an ask us questions in the issue comments if needed.
+3. You read the issue and ask us questions in the issue comments if needed.
 4. You read the Terms included in the repository.
 5. You fork the code and do the work.
 6. You open a pull request with your finished code and add a PayPal email link in the comments section and a copy of the Terms with your completed information that will allow us to pay you for your contribution.
 7. If we merge your contribution, we’ll pay you via PayPal.
 
+In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
 ###Pay4Pull is an experiment
 It's an exploration in new ways to do IT development.This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place (RFP anyone?). This is a much more granular approach.
 
-This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
+This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
 
 ### Get set up in GitHub
 There are [awesome resources available on GitHub](https://help.github.com/) that will help you get familiar with the mechanics and lingo used on the site. Here's some key resources to get your started:
