@@ -1,7 +1,7 @@
 Everything you need to know to collaborate with developers on your government organization's Pay for Pull Opportunity.
 
 ### Guides
-* Joining the BCDevExchange for governmemnt organizations
+* Joining the BCDevExchange for government organizations
 * Posting a Pay for Pull
 * Obtaining approvals for your Pay for Pull
 * Assigning roles for your Pay for Pull
