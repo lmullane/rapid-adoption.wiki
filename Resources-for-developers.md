@@ -1,8 +1,13 @@
-Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
+## Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
+
+###What is Pay4Pull?
+Essentially it’s cash for code. It's an exploration in new ways to do IT development. In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place (RFP anyone?). This is a much more granular approach.
+
 
 ### Get set up in GitHub
 There are awesome resources available on the GitHub site that will help you get familiar with the mechanics and lingo used on the site.
 * [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
+* [About issues](https://help.github.com/articles/about-issues/)
 * [Fork a Repo](https://help.github.com/articles/fork-a-repo/)
 * [Using pull requests](https://help.github.com/articles/using-pull-requests/)
 * [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/)
