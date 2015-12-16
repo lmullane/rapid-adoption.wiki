@@ -4,11 +4,11 @@
 Essentially it’s cash for code. In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
 It’s pretty simple:
-1.	We flag issues with a “Help Wanted” and a “$ Amount” tag that identify it as an issue we are going to Pay4Pull.
-2.	You fork the code and do the work.
-3.	You read the Terms included in the repository.
-4.	You open a pull request with your finished code and add a PayPal button/email link in the comments section and a copy of the Terms with your completed information that will allow us to pay you for your contribution.
-5.	If we merge your contribution, we’ll pay you via PayPal.
+1. We label GitHub issues with a “Help Wanted” and a “$ Amount” tag that identify it as an issue we are going to Pay4Pull.
+2. You fork the code and do the work.
+3. You read the Terms included in the repository.
+4. You open a pull request with your finished code and add a PayPal button/email link in the comments section and a copy of the Terms with your completed information that will allow us to pay you for your contribution.
+5. If we merge your contribution, we’ll pay you via PayPal.
 
 
 ###Pay4Pull is an experiment
