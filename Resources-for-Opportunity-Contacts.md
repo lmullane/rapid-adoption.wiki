@@ -1,4 +1,3 @@
-## Resources for Developers
 Everything you need to participate in a Pay for Pull Opportunity via the BCDevExchange
 
 ### Guides
@@ -18,7 +17,7 @@ Everything you need to participate in a Pay for Pull Opportunity via the BCDevEx
 * Reviewing pull requests for your Pay for Pull
 * Accepting a pull request
 * Accepting multiple pull requests
-*[ Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
+*[Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
 * [Closing a pull request](https://help.github.com/articles/closing-a-pull-request/)
 * [Deleting branches in a pull request](https://help.github.com/articles/deleting-branches-in-a-pull-request/)
 * Pay for Pull Terms
