@@ -27,7 +27,7 @@ Everything government technical contacts need to know to set up and collaborate 
 * [Creating an issue](https://help.github.com/articles/creating-an-issue/)
 * [Creating and editing labels for issues and pull requests](https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/)
 * Collaborating with developers on a Pay for Pull
-* Reviewing pull requests (i.e. code)for your Pay for Pull
+* Reviewing pull requests (i.e. code) for your Pay for Pull
 * Accepting a pull request
 * Accepting multiple pull requests
 *[Merging a pull request](https://help.github.com/articles/merging-a-pull-request/)
