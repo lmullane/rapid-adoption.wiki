@@ -1,7 +1,10 @@
 Everything you need to know to collaborate with developers on your government organization's Pay for Pull Opportunity.
 
 ### Guides
+* [GitHub Guide for Public Servants](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Open-Source-Development-Employee-Guide/README.md)
 * [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
+* [About Two-Factor Authentication](https://help.github.com/articles/about-two-factor-authentication/)
+* [Adding an email address to your GitHub account](https://help.github.com/articles/adding-an-email-address-to-your-github-account/)
 * [Create a Repo](https://help.github.com/articles/create-a-repo/)
 * Using the Pay for Pull Repo template
 * [Creating a team](https://help.github.com/articles/creating-a-team/)
