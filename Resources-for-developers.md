@@ -1,8 +1,20 @@
 ## Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
 
 ###What is Pay4Pull?
-Essentially it’s cash for code. It's an exploration in new ways to do IT development. In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place (RFP anyone?). This is a much more granular approach.
+Essentially it’s cash for code. In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
+It’s pretty simple:
+1.	We flag issues with a “Help Wanted” and a “$ Amount” tag that identify it as an issue we are going to Pay4Pull.
+2.	You fork the code and do the work.
+3.	You read the Terms included in the repository.
+4.	You open a pull request with your finished code and add a PayPal button/email link in the comments section and a copy of the Terms with your completed information that will allow us to pay you for your contribution.
+5.	If we merge your contribution, we’ll pay you via PayPal.
+
+
+###Pay4Pull is an experiment
+It's an exploration in new ways to do IT development.This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place (RFP anyone?). This is a much more granular approach.
+
+This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
 
 ### Get set up in GitHub
 There are [awesome resources available on GitHub](https://help.github.com/) that will help you get familiar with the mechanics and lingo used on the site. Here's some key resources to get your started:
