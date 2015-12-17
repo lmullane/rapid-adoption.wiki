@@ -1,6 +1,6 @@
 ## Everything developers need to participate in a Pay for Pull Opportunity via the BCDevExchange
 
-###What is Pay4Pull?
+###What is Pay for Pull?
 Essentially it’s cash for code. It’s pretty simple:
 
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
@@ -18,7 +18,7 @@ It's an exploration in new ways to do IT development.This is a big departure fro
 
 This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
 
-###How open are Pay4Pulls?
+###How open are Pay for Pulls?
 We’re aiming for 100% open. Openness is the hallmark of the Pay4Pull process. We’re working with open source code and open collaboration tools as well as ensuring all of our communication about each issue is open for anyone to access. Our goal is to support a transparent process from end to end. We also think developers will appreciate being able to reuse the code they submit if it is under an open source license.
 
 ### Get set up in GitHub
