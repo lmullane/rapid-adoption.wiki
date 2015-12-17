@@ -4,7 +4,7 @@
 Essentially it’s cash for code. It’s pretty simple:
 
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
-2. In the issue, we includes a user story and acceptance criteria that describes what we want.
+2. In the issue, we include a user story and acceptance criteria that describes what we want.
 3. You read the issue and ask us questions in the issue comments if needed.
 4. You read the Terms included in the repository.
 5. You fork the code and do the work.
