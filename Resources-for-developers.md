@@ -36,7 +36,7 @@ If you want to get paid for work on a Pay4Pull issue, you will need a PayPal bus
 Once you have your PayPal Business account, you will need to create a “Pay Now” button/email link and set the $ amount to the the fixed price label included in the GitHub issue (e.g. $1000). Remember, we work in Canadian dollars.
 * [Add a PayPal buy now link to email](https://www.paypal.com/webapps/mpp/get-started/add-buy-now-link-to-email)
 
-### Who can participate in a Pay4Pull?
+### Who can participate in a Pay for Pull?
 Pay4Pull opportunities are open to all developers, big and small, who accept the Terms. Unless you have a conflict of interest which could occur if you were involved in developing the opportunity or have a personal relationship with the technical contact.
 
 ###Finding Pay4Pull opportunities on the BCDevExchange
