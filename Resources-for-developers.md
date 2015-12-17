@@ -57,6 +57,6 @@ To make sure everyone has access to all the information being exchanged, we’re
 
 If you have a question about Pay for Pull in general, open an issue in this repository – we’d be happy to answer.
 
-###Do Pay for Pulls have a submission period?
+###Does a Pay for Pull have a submission period?
 Some Pay for Pull opportunities will remain open for a certain period of time, while others will remain open until the issue is resolved. If there is a time limit for considering pull requests, it will be identified in the issue description.
 
