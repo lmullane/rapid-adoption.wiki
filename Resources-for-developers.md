@@ -18,8 +18,8 @@ It's an exploration in new ways to do IT development.This is a big departure fro
 
 This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
 
-###How open are Pay for Pulls?
-We’re aiming for 100% open. Openness is the hallmark of the Pay4Pull process. We’re working with open source code and open collaboration tools as well as ensuring all of our communication about each issue is open for anyone to access. Our goal is to support a transparent process from end to end. We also think developers will appreciate being able to reuse the code they submit if it is under an open source license.
+###How open is this?
+We’re aiming for 100% open. Openness is a hallmark of the Pay for Pull process. We’re working with open source code and open collaboration tools and ensuring all of our communication about each issue is open for anyone to access. Our goal is to support a transparent process from end to end. We also think developers will appreciate being able to reuse the code they submit if it is under an open source license.
 
 ### Get set up in GitHub
 There are [awesome resources available on GitHub](https://help.github.com/) that will help you get familiar with the mechanics and lingo used on the site. Here's some key resources to get your started:
@@ -37,7 +37,17 @@ Once you have your PayPal Business account, you will need to create a “Pay Now
 * [Add a PayPal buy now link to email](https://www.paypal.com/webapps/mpp/get-started/add-buy-now-link-to-email)
 
 ### Who can participate in a Pay for Pull?
-Pay4Pull opportunities are open to all developers, big and small, who accept the Terms. Unless you have a conflict of interest which could occur if you were involved in developing the opportunity or have a personal relationship with the technical contact.
+Pay for Pull opportunities are open to all developers. So, unless you have a conflict of interest which could occur if you were involved in developing the opportunity or have a personal relationship with the technical contact in all likelihood you’re good to go.
+
+###What are the Terms of the Pay for Pull transactions?
+The Terms set the rules for participation in a Pay for Pull, including how you’ll get paid if you are successful. You need to read, accept, and include the Terms with your with your pull request.
+
+The Terms require the government organization issuing the opportunity to review pull requests in the order received and to make payment decisions based on the acceptance criteria in the issue. 
+
+For the developer, the Terms outline your responsibilities and the process and that you have the right to submit the material in your pull request. 
+
+Other important considerations in the Terms you need to know include there is no obligation for the issuer to make an award and that the issuer can modify or close an opportunity at any time. 
+ 
 
 ###Finding Pay4Pull opportunities on the BCDevExchange
 We are setting up a page on the BCDevExchange.org to list the Pay4Pull issues in a central place. They will also appear on various profile pages on the Developers’ ‘exchange site.
@@ -47,12 +57,8 @@ To make sure everyone has access to all the information being exchanged, we’re
 
 If you have a question about Pay4Pull in general, open an issue in this repository – we’d be happy to answer.
 
-###Do Pay4Pulls have a submission period?
-Some Pay4Pull opportunities will only remain open for a certain period of time, while others will remain open until the issue is resolved. If there is a time limit for considering pull requests, it will be identified in the issue description.
-
-Remember – no matter whether an opportunity has an end date or not, the first pull request (or pull requests, if the opportunity will accept more than one response) that meet the acceptance criteria is the one that will receive payment.
+###Do Pay for Pulls have a submission period?
+Some Pay for Pull opportunities will remain open for a certain period of time, while others will remain open until the issue is resolved. If there is a time limit for considering pull requests, it will be identified in the issue description.
 
 ###Who owns the code?
 All contributors retain the original copyright to their stuff, but by contributing to a Pay4Pull project, you grant a world-wide, royalty-free, perpetual, irrevocable, non-exclusive, transferable license to all users under the terms of the licenses under which code, data and content of a project is distributed (you can find license information in each project repo on GitHub).
-
-* Pay for Pull Terms
