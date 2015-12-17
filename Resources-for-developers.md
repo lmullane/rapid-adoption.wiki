@@ -13,7 +13,7 @@ Essentially it’s cash for code. It’s pretty simple:
 
 In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
-###Pay4Pull is an experiment
+###Pay for Pull is an experiment
 It's an exploration in new ways to do IT development.This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place (RFP anyone?). This is a much more granular approach.
 
 This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
