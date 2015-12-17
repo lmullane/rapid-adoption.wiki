@@ -49,16 +49,14 @@ For the developer, the Terms outline your responsibilities and the process and t
 Other important considerations in the Terms you need to know include there is no obligation for the issuer to make an award and that the issuer can modify or close an opportunity at any time. 
  
 
-###Finding Pay4Pull opportunities on the BCDevExchange
-We are setting up a page on the BCDevExchange.org to list the Pay4Pull issues in a central place. They will also appear on various profile pages on the Developers’ ‘exchange site.
+###Finding Pay for Pull opportunities on the BCDevExchange
+We are setting up a page on the BCDevExchange.org to list the Pay for Pull issues in a central place. They will also appear on various profile pages on the BCDevExchange website.
 
-###Asking questions about a Pay4Pull
-To make sure everyone has access to all the information being exchanged, we’re using GitHub to facilitate all Q&As related to an issue. Post all questions you have on a Pay4Pull in the issue by using the comment function in GitHub. The government technical contact will respond there.
+###Asking questions about a Pay for Pull
+To make sure everyone has access to all the information being exchanged, we’re using GitHub to facilitate all Q&As related to an issue. Post all questions you have on a Pay for Pull in the issue by using the comment function in GitHub. The government technical contact will respond there.
 
-If you have a question about Pay4Pull in general, open an issue in this repository – we’d be happy to answer.
+If you have a question about Pay for Pull in general, open an issue in this repository – we’d be happy to answer.
 
 ###Do Pay for Pulls have a submission period?
 Some Pay for Pull opportunities will remain open for a certain period of time, while others will remain open until the issue is resolved. If there is a time limit for considering pull requests, it will be identified in the issue description.
 
-###Who owns the code?
-All contributors retain the original copyright to their stuff, but by contributing to a Pay4Pull project, you grant a world-wide, royalty-free, perpetual, irrevocable, non-exclusive, transferable license to all users under the terms of the licenses under which code, data and content of a project is distributed (you can find license information in each project repo on GitHub).
